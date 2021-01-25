@@ -2,6 +2,6 @@
 
 [python]()
 
-[Home](Home.md)
+[Home]()
 
-[bash](bash.md)
+[bash](bash)
