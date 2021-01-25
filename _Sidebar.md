@@ -1,7 +1,11 @@
-[C++]()
+[c](c)
 
-[python]()
+[c++](cpp)
 
-[Home]()
+[go](go)
+
+[python](python)
+
+[lua](lua)
 
 [bash](bash)
